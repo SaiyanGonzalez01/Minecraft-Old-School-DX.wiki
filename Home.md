@@ -6,6 +6,6 @@ Welcome to the Minecraft Old-School Official Wiki! Here You can find documentati
 
 Get Started:
 
-* Compiling
+* [Compiling](https://github.com/SaiyanGonzalez01/Minecraft-Old-School-ReDefault/wiki/Compiling)
 * Style Guide / Texturing Guide
 * Beginner's Guide: Learning The Basics
