@@ -2,10 +2,10 @@
 
 
 ***
-Welcome to the Minecraft Old-School Official Wiki! Here You can find documentation on compiling, texturing, and a few more.
-
+Welcome to the Minecraft Old-School Official Wiki! Here You can find documentation on compiling, stuff about the game, and more!
 Get Started:
 
 * [Compiling](https://github.com/SaiyanGonzalez01/Minecraft-Old-School-ReDefault/wiki/Compiling)
-* Style Guide / Texturing Guide
-* Beginner's Guide: Learning The Basics
+* [Blocks](https://github.com/SaiyanGonzalez01/Minecraft-Old-School-ReDefault/wiki/Blocks)
+* [Items](https://github.com/SaiyanGonzalez01/Minecraft-Old-School-ReDefault/wiki/Items)
+* [Mobs](https://github.com/SaiyanGonzalez01/Minecraft-Old-School-ReDefault/wiki/Mobs)
